@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/brightfuture-school/static/css/main.fc20f2b2.css",
+    "main.js": "/brightfuture-school/static/js/main.09d62c0a.js",
+    "static/media/bootstrap-icons.woff?": "/brightfuture-school/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/brightfuture-school/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/brightfuture-school/index.html",
+    "main.fc20f2b2.css.map": "/brightfuture-school/static/css/main.fc20f2b2.css.map",
+    "main.09d62c0a.js.map": "/brightfuture-school/static/js/main.09d62c0a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fc20f2b2.css",
+    "static/js/main.09d62c0a.js"
+  ]
+}
